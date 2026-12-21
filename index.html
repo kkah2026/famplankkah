@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>Temujanji Perancang Keluarga | KK Ayer Hitam</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap stack">
+    <div class="row between"><span class="small">KK Ayer Hitam · Kedah</span><button class="lang" id="lang" type="button">English</button></div>
+    <h1 data-t="title"></h1>
+    <p data-t="subtitle"></p>
+  </div>
+</header>
+<main class="card panel">
+  <div class="steps" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+
+  <form id="s1" class="stack" novalidate>
+    <h2 data-t="step1"></h2>
+    <div class="seg" role="group" aria-label="ID type">
+      <button type="button" data-type="IC" aria-pressed="true" data-t="ic"></button>
+      <button type="button" data-type="PASSPORT" aria-pressed="false" data-t="passport"></button>
+    </div>
+    <label><span id="icLabel"></span><input id="ic" inputmode="numeric" autocomplete="off" maxlength="14" required></label>
+    <button class="btn block" data-t="next"></button>
+  </form>
+
+  <div id="loading" class="stack" hidden></div>
+
+  <form id="s2" class="stack" novalidate hidden>
+    <h2 data-t="step2"></h2>
+    <p class="note" id="foundNote" hidden data-t="found"></p>
+    <label><span data-t="name"></span><input id="name" autocomplete="name" maxlength="100" required></label>
+    <label><span data-t="phone"></span><input id="phone" type="tel" inputmode="numeric" autocomplete="tel" value="01" required></label>
+    <label><span data-t="email"></span><input id="email" type="text" inputmode="email" autocomplete="email" maxlength="120"></label>
+    <label><span data-t="method"></span>
+      <select id="method" required><option value="" data-t="choose"></option><option>Implanon</option><option>IUCD</option></select></label>
+    <label><span data-t="notes"></span><textarea id="notes" maxlength="500"></textarea></label>
+    <input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="two"><button type="button" class="btn ghost" data-back="s1" data-t="back"></button><button class="btn" data-t="review"></button></div>
+  </form>
+
+  <div id="s3" class="stack" hidden>
+    <h2 data-t="step3"></h2>
+    <dl class="kv" id="summary"></dl>
+    <div class="two"><button type="button" class="btn ghost" data-back="s2" data-t="back"></button><button class="btn" id="send" data-t="submit"></button></div>
+  </div>
+
+  <div id="done" class="stack" hidden></div>
+</main>
+<p class="wrap small muted" style="text-align:center;padding:0 16px 24px" data-t="privacy"></p>
+<script src="assets/config.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/client.js"></script>
+</body>
+</html>
