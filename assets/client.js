@@ -2,7 +2,7 @@ const T = {
   ms: { title: 'Temujanji Perancang Keluarga', subtitle: 'Implanon & IUCD. Hantar permohonan, doktor akan tetapkan tarikh dan masa.',
     step1: 'Semak rekod anda', ic: 'Kad Pengenalan', passport: 'Pasport', icLabel: 'No. Kad Pengenalan (12 digit)', ppLabel: 'No. Pasport',
     next: 'Seterusnya', step2: 'Maklumat anda', found: 'Rekod dijumpai. Sila semak maklumat anda. Nombor bertanda * diambil daripada rekod klinik; tukar jika sudah berubah.',
-    name: 'Nama penuh', phone: 'No. telefon', email: 'E-mel (tidak wajib)', method: 'Kaedah', choose: '— Pilih —', notes: 'Catatan (tidak wajib)',
+    name: 'Nama penuh', phone: 'No. telefon', email: 'E-mel (untuk menerima tarikh)', method: 'Kaedah', choose: '— Pilih —', notes: 'Catatan (tidak wajib)',
     back: 'Kembali', review: 'Semak', step3: 'Sahkan permohonan', submit: 'Hantar permohonan', privacy: 'Maklumat anda digunakan untuk urusan temujanji klinik sahaja.',
     badIc: 'No. KP mesti 12 digit.', badPp: 'Masukkan no. pasport yang sah.', badName: 'Masukkan nama penuh.', badPhone: 'Masukkan no. telefon yang sah, cth. 0123456789.',
     badEmail: 'E-mel tidak sah. Betulkan atau kosongkan.', badMethod: 'Pilih Implanon atau IUCD.',
