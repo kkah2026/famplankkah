@@ -248,4 +248,14 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) chec
 setInterval(checkIdle, 30000);
 
 initGoogle();
-if (!checkIdle() && S.token) load();
+    (async () => {
+      const m = /[#&]sso=([a-f0-9]{40})/.exec(location.hash);          // opened from SIAGA: one-time code in the link
+      if (m) {
+        history.replaceState(null, '', location.pathname + location.search);   // remove the code from the address bar
+        $('#login').hidden = true; toast('Log masuk dari SIAGA…');
+        const res = await api('ssoLogin', { code: m[1] });
+        if (res.ok) return afterLogin(res);
+        $('#login').hidden = false; toast(res.error, 'bad');
+      }
+      if (!checkIdle() && S.token) load();
+    })();
